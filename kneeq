@@ -1,0 +1,14 @@
+import random
+import time
+
+def simulate_greenhouse():
+    temp = round(random.uniform(18, 32), 1)
+    hum = round(random.uniform(50, 90), 1)
+    co2 = random.randint(350, 900)
+
+    return {"temperature": temp, "humidity": hum, "co2": co2}
+
+while True:
+    data = simulate_greenhouse()
+    print(data)
+    time.sleep(1)
